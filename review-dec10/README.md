@@ -14,4 +14,4 @@ All eleven speakers appear together beside the flag from 20.08 to 42.40 seconds.
 
 ![Stationary lineup](lobby-06.jpg)
 
-Strip: 2304 × 256; the original cover photograph shows the flag, soldier and tank; native jacket lettering stays fixed while the colored sky moves. The photographer credit is drawn from the event program artwork. Lobby and podium: 51.44 seconds, 25 fps.
+Strip: 2304 × 256; the original cover photograph shows the flag, soldier and tank; native jacket lettering stays fixed while the colored sky moves on both sides. The right-hand cloud bank drifts continuously. The photographer credit is drawn from the event program artwork. Lobby and podium: 51.44 seconds, 25 fps.
