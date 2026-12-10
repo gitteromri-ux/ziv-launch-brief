@@ -9,8 +9,9 @@ All eleven speakers appear together beside the flag from 17.24 to 39.56 seconds.
 4. Israel passage: [1080p](lobby-04.jpg) · [4K](podium-04.jpg)
 5. Flag reveal: [1080p](lobby-05.jpg) · [4K](podium-05.jpg)
 6. Full speaker lineup: [1080p](lobby-06.jpg) · [4K](podium-06.jpg)
-7. Closing cover: [1080p](lobby-07.jpg) · [4K](podium-07.jpg)
+7. Research in numbers (39.56–46.56 s): [1080p](lobby-07.jpg) · [4K](podium-07.jpg)
+8. Closing cover: [1080p](lobby-08.jpg) · [4K](podium-08.jpg)
 
 ![Stationary lineup](lobby-06.jpg)
 
-Strip: 2304 × 256; original jacket lettering, author, descriptor and photographer credit stay fixed over moving sunset clouds. Lobby and podium: 41.60 seconds, 25 fps.
+Strip: 2304 × 256; original jacket lettering, author, descriptor and photographer credit stay fixed over moving sunset clouds. Lobby and podium: 48.60 seconds, 25 fps.
