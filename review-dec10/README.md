@@ -11,10 +11,10 @@ Actual decoded video frames, not mockups. Every distinct screen is included at b
 - [x] **Opening:** the photographed cover title reads כך נפלנו כך נקום on one line; the book’s subtitle and author text appear below. No portrait book mockup.
 - [x] **Quotation selection:** the first quotation, the single WhatsApp quotation, and the final Israel passage remain. The discarded cohesion quotation and the “מרוב שפחדנו” quotation do not appear.
 - [x] **Lettering:** the words appear together on a fixed baseline. No letter-by-letter entrance in either main video or the strip. בוואטסאפ stays bold; only ישראל is blue in עוד ישראל אמיתית.
-- [x] **Flag sequence:** the last two quote screens use the same flag shot. The light rises through the reveal, with a 4.40-second hold for עוד ישראל אמיתית; the lit flag remains behind the speakers. The speaker background is a held image, not continuous flag footage.
-- [x] **Speaker program:** all 11 names appear, Olmert first and Ashkenazi second. Roles are shortened for the venue screen; Rabbi Yitzhak Shapira has no separate role line on the printed program.
+- [x] **Flag sequence:** the last two quote screens use the same flag shot. The light rises through the reveal, with a 4.40-second hold for עוד ישראל אמיתית; the lit flag remains behind the speakers. Sunset cloud color comes from the jacket. The speaker background is a held image, not continuous flag footage.
+- [x] **Speaker program:** all 11 names appear, Olmert first and Ashkenazi second. Names are set at 116 px and role lines at 76 px on the 1080p canvas. Roles are shortened for the venue screen; Rabbi Yitzhak Shapira has no separate role line on the printed program.
 - [x] **Closing and credit:** the closing cover artwork fills the landscape screen. קרדיט צילום: זיו קורן is on the opening and closing frames only.
-- [x] **Files checked:** the three public MP4s matched the render masters byte for byte. Lobby 1920 × 1080 and podium 3840 × 2160: 906 frames each. Strip 2304 × 256: 650 frames (26 seconds).
+- [x] **Files checked:** all three output streams were checked. Lobby 1920 × 1080 and podium 3840 × 2160: 906 frames each. Strip 2304 × 256: 650 frames (26 seconds).
 
 **Reading-time check:** Speaker cards run 1.12–1.76 seconds. The longest titles merit a final readability check from the actual venue viewing distance; these screenshots cannot establish that.
 
