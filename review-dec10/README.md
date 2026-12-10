@@ -13,4 +13,4 @@ All eleven speakers appear together beside the flag from 17.24 to 39.56 seconds.
 
 ![Stationary lineup](lobby-06.jpg)
 
-Strip unchanged: 2304 × 256. Lobby and podium: 41.60 seconds, 25 fps.
+Strip: 2304 × 256; original jacket lettering, author, descriptor and photographer credit stay fixed over moving sunset clouds. Lobby and podium: 41.60 seconds, 25 fps.
